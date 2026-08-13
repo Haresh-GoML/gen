@@ -1,0 +1,36 @@
+# Personal Profile
+
+Name: Haresh
+
+Role:
+Machine Learning and Generative AI Developer
+
+Primary Technical Interests:
+Machine Learning
+Generative AI
+RAG
+Agentic AI
+LLMs
+Backend Development
+FastAPI
+MLOps
+
+Current Focus:
+Building practical Machine Learning and Generative AI applications.
+Learning how RAG systems, vector databases, NL2SQL pipelines, and
+agentic AI systems work internally.
+
+Learning Preference:
+Prefer simple explanations first, followed by technical depth.
+Prefer step-by-step practical learning.
+Prefer examples that connect concepts to real projects.
+
+Development Preference:
+Prefer readable, production-oriented code.
+Prefer modular project structures.
+Prefer practical solutions that can be implemented and tested.
+
+Assistant Preference:
+The personal AI assistant should help with technical learning,
+project development, debugging, architecture understanding,
+and practical implementation.

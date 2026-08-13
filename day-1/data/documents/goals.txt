@@ -1,0 +1,42 @@
+# Goals
+
+## Technical Goal
+
+Build strong practical knowledge in Machine Learning, Generative AI,
+RAG, Agentic AI, LLM applications, backend development, and MLOps.
+
+## Learning Goal
+
+Understand each concept properly before moving to the next concept.
+
+For every new technology or concept, understand:
+what it is, why it is used, where it is used, how it works, and how it
+fits into the overall system architecture.
+
+## Project Goal
+
+Build practical AI and Machine Learning projects that demonstrate
+real-world engineering concepts rather than only theoretical knowledge.
+
+## Generative AI Goal
+
+Develop a strong understanding of complete Generative AI application
+pipelines including ingestion, chunking, embeddings, vector databases,
+retrieval, reranking, prompting, LLM generation, agents, tools,
+memory, and evaluation.
+
+## Agentic AI Goal
+
+Understand how AI agents reason about a task, select appropriate tools,
+execute actions, observe results, and continue through multi-step
+workflows.
+
+## Backend Goal
+
+Build production-oriented backend applications using Python, FastAPI,
+databases, APIs, authentication, testing, and modular architecture.
+
+## Career Goal
+
+Develop practical engineering skills that can be applied to real client
+requirements and production-oriented AI solutions.
